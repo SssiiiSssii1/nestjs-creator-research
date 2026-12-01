@@ -1,4 +1,5 @@
 # NestJS Creator Research
+![](./imgs/artWork.png)
 
 ## Project Overview
 
@@ -7,7 +8,6 @@ This is an independent research project exploring Kamil Myśliwiec's engineering
 ## Motivation
 
 This is not another NestJS tutorial. It does not explain how to build an application with the framework. Instead, it investigates the thinking behind the framework's design: why particular abstractions exist, which trade-offs were accepted, and how those decisions evolved across releases.
-
 ## Research Topics
 
 - [NestJS philosophy](research.md#2-his-engineering-philosophy-seven-recurring-principles)
