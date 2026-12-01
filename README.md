@@ -35,17 +35,12 @@ Official NestJS documentation is not attributed to Kamil. When a source could no
 
 - [research.md](research.md) — the full research document.
 - [SOURCES.md](SOURCES.md) — categorized index of the sources cited in the research.
-- [LICENSE](LICENSE) — the CC BY 4.0 license for the original research text.
-
-## License
-
-The original research text in this repository is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE](LICENSE) for the official license text.
-
-Third-party content, quotations, logos, and linked materials remain subject to their respective owners' rights and licenses. This license does not cover Kamil Myśliwiec's original content or any other third-party material.
 
 ## Disclaimer
 
 This is an independent research project. It is not affiliated with, endorsed by, or officially associated with Kamil Myśliwiec, NestJS, or Trilon. Statements attributed to Kamil are linked to their respective original sources. Interpretations are the researcher's own.
+
+Third-party content, quotations, logos, and linked materials remain subject to their respective owners' rights and licenses. Kamil Myśliwiec's original content and other third-party material remain subject to their respective owners' rights and licenses.
 
 ## Contributions
 
