@@ -10,15 +10,15 @@ This is not another NestJS tutorial. It does not explain how to build an applica
 
 ## Research Topics
 
-- NestJS philosophy
-- Dependency Injection and IoC
-- Modules and application architecture
-- Separation of Concerns
-- Abstraction and flexibility
-- Developer Experience
-- Performance and scalability
-- Engineering trade-offs
-- Evolution of architectural decisions
+- [NestJS philosophy](research.md#2-his-engineering-philosophy-seven-recurring-principles)
+- [Dependency Injection and IoC](research.md#3-why-was-nestjs-designed-this-way)
+- [Modules and application architecture](research.md#3-why-was-nestjs-designed-this-way)
+- [Separation of Concerns](research.md#principle-3-separate-responsibilities-and-reduce-coupling)
+- [Abstraction and flexibility](research.md#principle-1-provide-structure-without-turning-it-into-a-cage)
+- [Developer Experience](research.md#principle-6-developer-experience-can-matter-more-than-strict-adherence-to-a-standard)
+- [Performance and scalability](research.md#principle-5-platform-independence-and-performance-awareness)
+- [Engineering trade-offs](research.md#4-his-views-on-backend-engineering)
+- [Evolution of architectural decisions](research.md#5-controversial-decisions-and-how-his-position-has-evolved)
 
 ## Research Methodology
 
